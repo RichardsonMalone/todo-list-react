@@ -1,0 +1,44 @@
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.todoList {
+  text-align: center;
+}
+
+h1 {
+  padding: 10px;
+}
+
+input {
+  padding: 5px;
+  border-radius: 1px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid gray;
+  margin: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-bottom: 1.5px solid #007bff;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  padding: 5px;
+  border: 3px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
